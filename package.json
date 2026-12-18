@@ -93,6 +93,9 @@
     "vitest": "^4.1.6"
   },
   "overrides": {
-    "minimist": "1.2.8"
+    "minimist": "1.2.8",
+    "vitest": {
+      "vite@^8": "^8.4.4"
+    }
   }
 }
